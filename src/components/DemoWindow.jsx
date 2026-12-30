@@ -87,7 +87,6 @@ export default function DemoWindow() {
               muted
               loop={!reduced}
               playsInline
-              controls
               preload="metadata"
               poster={`${base}demo-poster.jpg`}
               onTimeUpdate={handleTime}
